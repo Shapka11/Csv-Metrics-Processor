@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <RootNamespace>Application</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\Cmp.Application.Abstractions\Cmp.Application.Abstractions.csproj" />
+      <ProjectReference Include="..\Cmp.Application.Contracts\Cmp.Application.Contracts.csproj" />
+      <ProjectReference Include="..\..\Domain\Cmp.Domain\Cmp.Domain.csproj" />
+    </ItemGroup>
+
+</Project>
